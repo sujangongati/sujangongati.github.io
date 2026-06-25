@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html data-mode="light" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport" />
+  <title>Sujan Reddy</title>
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='40' font-size='24' text-anchor='middle' fill='white' font-family='Arial,sans-serif'%3ESR%3C/text%3E%3C/svg%3E" />
+  <meta content="Sujan Reddy — Software Developer, Computer Science student, Open source enthusiast"
+    name="description" />
+  <script src="assets/js/theme-init.js"></script>
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0&display=swap"
+    rel="stylesheet" />
+  <link href="assets/css/styles.css" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- ═══════════════════════════════════
+     DESKTOP NAVIGATION RAIL
+  ═══════════════════════════════════ -->
+  <nav aria-label="Main navigation" class="nav-rail">
+    <div class="nav-brand" title="Sujan Reddy">SR</div>
+    <div class="nav-items-group">
+      <a class="nav-item active" data-section="hero" href="#hero">
+        <div class="nav-pill"><span class="material-symbols-rounded">home</span></div>
+        <span class="nav-label-text">Home</span>
+      </a>
+      <a class="nav-item" data-section="experience" href="#experience">
+        <div class="nav-pill"><span class="material-symbols-rounded">work</span></div>
+        <span class="nav-label-text">Work</span>
+      </a>
+      <a class="nav-item" data-section="projects" href="#projects">
+        <div class="nav-pill"><span class="material-symbols-rounded">code</span></div>
+        <span class="nav-label-text">Projects</span>
+      </a>
+      <a class="nav-item" data-section="skills" href="#skills">
+        <div class="nav-pill"><span class="material-symbols-rounded">category</span></div>
+        <span class="nav-label-text">Skills</span>
+      </a>
+      <a class="nav-item" data-section="education" href="#education">
+        <div class="nav-pill"><span class="material-symbols-rounded">school</span></div>
+        <span class="nav-label-text">Edu</span>
+      </a>
+      <a class="nav-item" data-section="achievements" href="#achievements">
+        <div class="nav-pill"><span class="material-symbols-rounded">emoji_events</span></div>
+        <span class="nav-label-text">More</span>
+      </a>
+    </div>
+    <div class="nav-divider"></div>
+    <div class="nav-controls">
+      <button aria-label="Cycle theme" class="ctrl-btn theme-ctrl" id="rail-theme-btn" title="Change theme">
+        <span class="material-symbols-rounded">palette</span>
+      </button>
+      <span class="theme-name-label" id="rail-theme-name">Bay</span>
+      <button aria-label="Toggle dark mode" class="ctrl-btn dark-ctrl" id="rail-dark-btn" title="Toggle dark mode">
+        <span class="material-symbols-rounded" id="rail-dark-icon">dark_mode</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════
+     MOBILE TOP APP BAR
+  ═══════════════════════════════════ -->
+  <header aria-label="App bar" class="top-app-bar">
+    <span class="tbar-brand">Sujan Reddy</span>
+    <div class="tbar-actions">
+      <button aria-label="Cycle theme" class="ctrl-btn theme-ctrl icon-btn" id="top-theme-btn">
+        <span class="material-symbols-rounded">palette</span>
+      </button>
+      <button aria-label="Toggle dark mode" class="ctrl-btn dark-ctrl icon-btn" id="top-dark-btn">
+        <span class="material-symbols-rounded" id="top-dark-icon">dark_mode</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════
+     MOBILE BOTTOM NAVIGATION
+  ═══════════════════════════════════ -->
+  <nav aria-label="Bottom navigation" class="bottom-nav">
+    <a class="nav-item active" data-section="hero" href="#hero">
+      <div class="nav-pill"><span class="material-symbols-rounded">home</span></div>
+      <span class="nav-label-text">Home</span>
+    </a>
+    <a class="nav-item" data-section="experience" href="#experience">
+      <div class="nav-pill"><span class="material-symbols-rounded">work</span></div>
+      <span class="nav-label-text">Work</span>
+    </a>
+    <a class="nav-item" data-section="projects" href="#projects">
+      <div class="nav-pill"><span class="material-symbols-rounded">code</span></div>
+      <span class="nav-label-text">Projects</span>
+    </a>
+    <a class="nav-item" data-section="skills" href="#skills">
+      <div class="nav-pill"><span class="material-symbols-rounded">category</span></div>
+      <span class="nav-label-text">Skills</span>
+    </a>
+    <a class="nav-item" data-section="achievements" href="#achievements">
+      <div class="nav-pill"><span class="material-symbols-rounded">emoji_events</span></div>
+      <span class="nav-label-text">More</span>
+    </a>
+  </nav>
+
+  <!-- ═══════════════════════════════════
+     MAIN CONTENT
+  ═══════════════════════════════════ -->
+  <main>
+    <!-- ─── HERO ─── -->
+    <section id="hero">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <div class="hero-pill">
+            <span class="material-symbols-rounded">location_on</span>
+            India · Open to full-time SDE roles
+          </div>
+          <h1 class="hero-name">
+            Hey, I'm<br /><span class="accent">Sujan Reddy</span>
+          </h1>
+          <p class="hero-role">
+            <strong>Computer Science Student</strong> · Software Developer ·
+            Full Stack Engineer · Open source contributor ·
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn btn-filled" href="https://github.com/sujanreddy" rel="noopener" target="_blank">
+              <span class="material-symbols-rounded">code</span> GitHub
+            </a>
+            <a class="btn btn-tonal" href="https://linkedin.com/in/sujanreddy" rel="noopener" target="_blank">
+              <span class="material-symbols-rounded">person</span> LinkedIn
+            </a>
+            <a class="btn btn-outlined" href="#projects">
+              <span class="material-symbols-rounded">article</span> Projects
+            </a>
+            <a class="btn btn-outlined" href="mailto:sujan.reddy@email.com">
+              <span class="material-symbols-rounded">mail</span> Email
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <div class="stat-val">9.0+</div>
+              <div class="stat-lbl">GPA / 10.0</div>
+            </div>
+            <div class="hero-stat">
+              <div class="stat-val">500+</div>
+              <div class="stat-lbl">Contributions</div>
+            </div>
+            <div class="hero-stat">
+              <div class="stat-val">1800+</div>
+              <div class="stat-lbl">LeetCode</div>
+            </div>
+            <div class="hero-stat">
+              <div class="stat-val">5+</div>
+              <div class="stat-lbl">Projects</div>
+            </div>
+          </div>
+        </div>
+        <div aria-hidden="true" class="hero-avatar">SR</div>
+      </div>
+    </section>
+
+    <div class="sec-line"></div>
+
+    <!-- ─── WORK EXPERIENCE ─── -->
+    <section id="experience">
+      <div class="sec-head reveal">
+        <div class="sec-eyebrow">Experience</div>
+        <h2 class="sec-title">Where I've worked</h2>
+      </div>
+      <div class="timeline">
+        <div class="t-item reveal d1">
+          <div class="t-dot"><span class="material-symbols-rounded">terminal</span></div>
+          <div class="t-card">
+            <div class="exp-head">
+              <span class="exp-company">Tech Solutions Inc.</span>
+              <span class="exp-badge">Jan 2025 – Present</span>
+            </div>
+            <div class="exp-role">Software Development Engineer Intern</div>
+            <p class="exp-desc">
+              Working on building scalable microservices architecture. Developed RESTful APIs handling 10K+ requests/day.
+              Implemented CI/CD pipelines reducing deployment time by 40%. Collaborated with cross-functional teams to deliver
+              features on schedule.
+            </p>
+            <div class="exp-tags">
+              <span class="tag">Java</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">AWS</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Kubernetes</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="t-item reveal d2">
+          <div class="t-dot"><span class="material-symbols-rounded">web</span></div>
+          <div class="t-card">
+            <div class="exp-head">
+              <span class="exp-company">StartupHub</span>
+              <span class="exp-badge">May 2024 – Dec 2024</span>
+            </div>
+            <div class="exp-role">Full Stack Developer Intern</div>
+            <p class="exp-desc">
+              Built responsive web applications using React and Node.js. Designed and implemented database schemas
+              for MongoDB. Created automated testing suites achieving 85% code coverage.
+              Mentored junior developers on best practices.
+            </p>
+            <div class="exp-tags">
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Jest</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="t-item reveal d3">
+          <div class="t-dot"><span class="material-symbols-rounded">groups</span></div>
+          <div class="t-card">
+            <div class="exp-head">
+              <span class="exp-company">Open Source Community</span>
+              <span class="exp-badge">Jan 2024 – Apr 2024</span>
+            </div>
+            <div class="exp-role">Open Source Contributor</div>
+            <p class="exp-desc">
+              Contributed to multiple open-source projects on GitHub. Fixed bugs and added new features to popular
+              libraries. Participated in code reviews and community discussions. Earned recognition as a top contributor.
+            </p>
+            <div class="exp-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Go</span>
+              <span class="tag">Git</span>
+              <span class="tag">Linux</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sec-line"></div>
+
+    <!-- ─── PROJECTS ─── -->
+    <section id="projects">
+      <div class="sec-head reveal">
+        <div class="sec-eyebrow">Projects</div>
+        <h2 class="sec-title">What I've built</h2>
+      </div>
+
+      <div class="chip-group reveal d1">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="fullstack">Full Stack</button>
+        <button class="chip" data-filter="backend">Backend</button>
+        <button class="chip" data-filter="ml">ML / AI</button>
+        <button class="chip" data-filter="devops">DevOps</button>
+      </div>
+
+      <div class="proj-grid">
+        <div class="proj-card reveal d1" data-tags="fullstack backend">
+          <div class="proj-icon"><span class="material-symbols-rounded">shopping_cart</span></div>
+          <div class="proj-title">E-Commerce Platform</div>
+          <p class="proj-desc">
+            Full-stack e-commerce application with user authentication, product catalog, shopping cart,
+            and payment integration. Built with microservices architecture for scalability.
+          </p>
+          <div class="proj-tags">
+            <span class="tag">React</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Stripe</span>
+          </div>
+          <div class="proj-links">
+            <a class="proj-link" href="#" target="_blank">
+              <span class="material-symbols-rounded">code</span> Code
+            </a>
+            <a class="proj-link" href="#" target="_blank">
+              <span class="material-symbols-rounded">open_in_new</span> Demo
+            </a>
+          </div>
+        </div>
+
+        <div class="proj-card reveal d2" data-tags="backend devops">
+          <div class="proj-icon"><span class="material-symbols-rounded">cloud</span></div>
+          <div class="proj-title">Cloud Task Scheduler</div>
+          <p class="proj-desc">
+            Distributed task scheduling system supporting cron jobs, one-time tasks, and retry mechanisms.
+            Features a dashboard for monitoring and managing scheduled tasks.
+          </p>
+          <div class="proj-tags">
+            <span class="tag">Go</span>
+            <span class="tag">Redis</span>
+            <span class="tag">gRPC</span>
+            <span class="tag">Docker</span>
+          </div>
+          <div class="proj-links">
+            <a class="proj-link" href="#" target="_blank">
+              <span class="material-symbols-rounded">code</span> Code
+            </a>
+          </div>
+        </div>
+
+        <div class="proj-card reveal d3" data-tags="ml">
+          <div class="proj-icon"><span class="material-symbols-rounded">psychology</span></div>
+          <div class="proj-title">Sentiment Analyzer</div>
+          <p class="proj-desc">
+            NLP-powered sentiment analysis tool that processes social media text, reviews, and comments.
+            Achieves 92% accuracy using fine-tuned transformer models.
+          </p>
+          <div class="proj-tags">
+            <span class="tag">Python</span>
+            <span class="tag">PyTorch</span>
+            <span class="tag">HuggingFace</span>
+            <span class="tag">FastAPI</span>
+          </div>
+          <div class="proj-links">
+            <a class="proj-link" href="#" target="_blank">
+              <span class="material-symbols-rounded">code</span> Code
+            </a>
+            <a class="proj-link" href="#" target="_blank">
+              <span class="material-symbols-rounded">open_in_new</span> Demo
+            </a>
+          </div>
+        </div>
+
+        <div class="proj-card reveal d4" data-tags="fullstack">
+          <div class="proj-icon"><span class="material-symbols-rounded">chat</span></div>
+          <div class="proj-title">Real-Time Chat App</div>
+          <p class="proj-desc">
+            WebSocket-based real-time messaging application with rooms, direct messages,
+            file sharing, and message encryption. Supports up to 1000 concurrent users.
+          </p>
+          <div class="proj-tags">
+            <span class="tag">Next.js</span>
+            <span class="tag">Socket.io</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">Redis</span>
+          </div>
+          <div class="proj-links">
+            <a class="proj-link" href="#" target="_blank">
+              <span class="material-symbols-rounded">code</span> Code
+            </a>
+          </div>
+        </div>
+
+        <div class="proj-card reveal d5" data-tags="devops backend">
+          <div class="proj-icon"><span class="material-symbols-rounded">monitoring</span></div>
+          <div class="proj-title">Infrastructure Monitor</div>
+          <p class="proj-desc">
+            Real-time infrastructure monitoring dashboard with alerting, log aggregation, and
+            metrics visualization. Tracks CPU, memory, disk, and network metrics.
+          </p>
+          <div class="proj-tags">
+            <span class="tag">Go</span>
+            <span class="tag">Prometheus</span>
+            <span class="tag">Grafana</span>
+            <span class="tag">K8s</span>
+          </div>
+          <div class="proj-links">
+            <a class="proj-link" href="#" target="_blank">
+              <span class="material-symbols-rounded">code</span> Code
+            </a>
+          </div>
+        </div>
+
+        <div class="proj-card reveal d5" data-tags="ml fullstack">
+          <div class="proj-icon"><span class="material-symbols-rounded">image</span></div>
+          <div class="proj-title">AI Image Generator</div>
+          <p class="proj-desc">
+            Web application that leverages diffusion models to generate images from text prompts.
+            Includes a gallery, prompt history, and style customization options.
+          </p>
+          <div class="proj-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Stable Diffusion</span>
+            <span class="tag">React</span>
+            <span class="tag">Flask</span>
+          </div>
+          <div class="proj-links">
+            <a class="proj-link" href="#" target="_blank">
+              <span class="material-symbols-rounded">code</span> Code
+            </a>
+            <a class="proj-link" href="#" target="_blank">
+              <span class="material-symbols-rounded">open_in_new</span> Demo
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sec-line"></div>
+
+    <!-- ─── SKILLS ─── -->
+    <section id="skills">
+      <div class="sec-head reveal">
+        <div class="sec-eyebrow">Skills</div>
+        <h2 class="sec-title">Tech I work with</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal d1">
+          <div class="skill-cat">
+            <span class="material-symbols-rounded">code</span>
+            Languages
+          </div>
+          <div class="skill-list">
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">TypeScript</span>
+            <span class="skill-tag">Go</span>
+            <span class="skill-tag">C++</span>
+            <span class="skill-tag">SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal d2">
+          <div class="skill-cat">
+            <span class="material-symbols-rounded">web</span>
+            Frontend
+          </div>
+          <div class="skill-list">
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">Next.js</span>
+            <span class="skill-tag">HTML/CSS</span>
+            <span class="skill-tag">Tailwind CSS</span>
+            <span class="skill-tag">Redux</span>
+            <span class="skill-tag">Vue.js</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal d3">
+          <div class="skill-cat">
+            <span class="material-symbols-rounded">dns</span>
+            Backend
+          </div>
+          <div class="skill-list">
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Spring Boot</span>
+            <span class="skill-tag">Express</span>
+            <span class="skill-tag">FastAPI</span>
+            <span class="skill-tag">GraphQL</span>
+            <span class="skill-tag">gRPC</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal d4">
+          <div class="skill-cat">
+            <span class="material-symbols-rounded">database</span>
+            Databases
+          </div>
+          <div class="skill-list">
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">Redis</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">Elasticsearch</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal d5">
+          <div class="skill-cat">
+            <span class="material-symbols-rounded">cloud</span>
+            DevOps & Cloud
+          </div>
+          <div class="skill-list">
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Kubernetes</span>
+            <span class="skill-tag">AWS</span>
+            <span class="skill-tag">GitHub Actions</span>
+            <span class="skill-tag">Terraform</span>
+            <span class="skill-tag">Linux</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal d5">
+          <div class="skill-cat">
+            <span class="material-symbols-rounded">build</span>
+            Tools & Others
+          </div>
+          <div class="skill-list">
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">Jira</span>
+            <span class="skill-tag">Figma</span>
+            <span class="skill-tag">Postman</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">IntelliJ</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sec-line"></div>
+
+    <!-- ─── EDUCATION ─── -->
+    <section id="education">
+      <div class="sec-head reveal">
+        <div class="sec-eyebrow">Education</div>
+        <h2 class="sec-title">Where I've studied</h2>
+      </div>
+
+      <div class="edu-card reveal d1">
+        <div class="edu-head">
+          <span class="edu-school">University of Technology</span>
+          <span class="edu-year">2021 – 2025</span>
+        </div>
+        <div class="edu-degree">B.Tech in Computer Science & Engineering</div>
+        <p class="edu-detail">GPA: 9.0 / 10.0 · Dean's List · Active member of coding club and technical committees</p>
+      </div>
+
+      <div class="edu-card reveal d2">
+        <div class="edu-head">
+          <span class="edu-school">Central Board of Secondary Education</span>
+          <span class="edu-year">2019 – 2021</span>
+        </div>
+        <div class="edu-degree">Higher Secondary Certificate (Class XII)</div>
+        <p class="edu-detail">Score: 95.2% · Science stream with Computer Science · School topper in Mathematics</p>
+      </div>
+    </section>
+
+    <div class="sec-line"></div>
+
+    <!-- ─── ACHIEVEMENTS ─── -->
+    <section id="achievements">
+      <div class="sec-head reveal">
+        <div class="sec-eyebrow">Achievements</div>
+        <h2 class="sec-title">Milestones & Recognition</h2>
+      </div>
+
+      <div class="ach-grid">
+        <div class="ach-card reveal d1">
+          <div class="ach-icon"><span class="material-symbols-rounded">emoji_events</span></div>
+          <div class="ach-title">Hackathon Winner</div>
+          <p class="ach-desc">
+            Won 1st place at National Level Hackathon 2024 among 500+ teams. Built an AI-powered health
+            monitoring solution in 36 hours.
+          </p>
+        </div>
+
+        <div class="ach-card reveal d2">
+          <div class="ach-icon"><span class="material-symbols-rounded">star</span></div>
+          <div class="ach-title">LeetCode Knight</div>
+          <p class="ach-desc">
+            Achieved Knight badge on LeetCode with 1800+ rating. Solved 500+ problems across various
+            difficulty levels. Top 5% globally.
+          </p>
+        </div>
+
+        <div class="ach-card reveal d3">
+          <div class="ach-icon"><span class="material-symbols-rounded">military_tech</span></div>
+          <div class="ach-title">Google Cloud Certified</div>
+          <p class="ach-desc">
+            Earned Google Cloud Associate Cloud Engineer certification. Demonstrated proficiency in
+            deploying applications and monitoring operations on GCP.
+          </p>
+        </div>
+
+        <div class="ach-card reveal d4">
+          <div class="ach-icon"><span class="material-symbols-rounded">diversity_3</span></div>
+          <div class="ach-title">Open Source Impact</div>
+          <p class="ach-desc">
+            Contributed to 15+ open-source repositories with 500+ contributions. Featured as a top
+            contributor in multiple projects.
+          </p>
+        </div>
+
+        <div class="ach-card reveal d5">
+          <div class="ach-icon"><span class="material-symbols-rounded">school</span></div>
+          <div class="ach-title">Academic Excellence</div>
+          <p class="ach-desc">
+            Maintained 9.0+ GPA throughout college. Received the Dean's Merit Award for outstanding
+            academic performance in Computer Science.
+          </p>
+        </div>
+
+        <div class="ach-card reveal d5">
+          <div class="ach-icon"><span class="material-symbols-rounded">article</span></div>
+          <div class="ach-title">Technical Writer</div>
+          <p class="ach-desc">
+            Published 10+ technical articles on Medium and dev.to covering topics like system design,
+            data structures, and web development best practices.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══════════════════════════════════
+     FOOTER
+  ═══════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a class="footer-link" href="https://github.com/sujanreddy" target="_blank" rel="noopener">
+        <span class="material-symbols-rounded">code</span> GitHub
+      </a>
+      <a class="footer-link" href="https://linkedin.com/in/sujanreddy" target="_blank" rel="noopener">
+        <span class="material-symbols-rounded">person</span> LinkedIn
+      </a>
+      <a class="footer-link" href="mailto:sujan.reddy@email.com">
+        <span class="material-symbols-rounded">mail</span> Email
+      </a>
+    </div>
+    <p>&copy; 2025 Sujan Reddy. Crafted with care.</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
